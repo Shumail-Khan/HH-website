@@ -6,7 +6,7 @@ export function Logo({ light = false, className }: { light?: boolean; className?
   return (
     <Link href="/" className={cn("group flex shrink-0 items-center gap-2.5 sm:gap-3", className)} aria-label="HH Constructions and Developers — Home">
       <Image
-        src="/logo.png"
+        src="/logo.webp"
         alt=""
         width={52}
         height={52}

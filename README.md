@@ -13,7 +13,7 @@ The corporate website, lead-generation platform and content management system fo
 - Smooth Framer Motion animations: page transitions, hero text reveal, scroll reveals, animated counters, project filter transitions and the mobile menu
 - Contact and quote forms validated on both client and server (React Hook Form + Zod), saved to the database, with email notifications
 - Google Maps embed, a floating WhatsApp button, and click-to-call and email links
-- SEO: per-page metadata, Open Graph and Twitter cards, `sitemap.xml`, `robots.txt`, and JSON-LD structured data (GeneralContractor and BlogPosting)
+- SEO: per-page metadata, branded Open Graph and Twitter share previews, browser and home-screen icons, `sitemap.xml`, `robots.txt`, and JSON-LD structured data (GeneralContractor and BlogPosting)
 - Responsive from 320 px phones to large desktops, with accessible markup, a skip link, focus states and reduced-motion support
 
 **Admin dashboard (`/admin`)**

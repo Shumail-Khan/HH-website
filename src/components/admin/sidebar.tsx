@@ -59,7 +59,7 @@ export function AdminSidebar({ admin, counts }: Props) {
   const content = (
     <div className="flex h-full flex-col">
       <div className="flex items-center gap-3 border-b border-white/10 px-6 py-5">
-        <Image src="/logo.png" alt="" width={44} height={44} className="h-11 w-11 shrink-0" />
+        <Image src="/logo.webp" alt="" width={44} height={44} className="h-11 w-11 shrink-0" />
         <div className="leading-tight">
           <p className="font-display text-sm font-bold text-white">High Horizon Marketing</p>
           <p className="text-xs text-white/50">Admin Panel</p>

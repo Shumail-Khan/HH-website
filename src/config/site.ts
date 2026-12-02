@@ -8,7 +8,7 @@ export const siteConfig = {
   description:
     "High Horizon Marketing and Developers delivers residential, commercial and turnkey construction, architectural design and real estate development with uncompromising quality and engineering excellence.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  ogImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&h=630&fit=crop&q=80",
+  ogImage: "/og-image.jpg",
 };
 
 export const mainNav = [

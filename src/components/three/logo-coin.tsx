@@ -9,7 +9,7 @@ import * as THREE from "three";
 function Coin({ reduced }: { reduced: boolean }) {
   const group = useRef<THREE.Group>(null);
   const pointer = useRef({ x: 0, y: 0 });
-  const texture = useLoader(THREE.TextureLoader, "/logo.png");
+  const texture = useLoader(THREE.TextureLoader, "/logo.webp");
 
   const materials = useMemo(() => {
     texture.colorSpace = THREE.SRGBColorSpace;

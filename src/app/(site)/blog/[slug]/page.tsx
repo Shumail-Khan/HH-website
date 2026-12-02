@@ -61,7 +61,7 @@ export default async function BlogPostPage({ params }: Props) {
     datePublished: post.publishedAt?.toISOString(),
     dateModified: post.updatedAt.toISOString(),
     author: { "@type": "Organization", name: siteConfig.name },
-    publisher: { "@type": "Organization", name: siteConfig.name, logo: { "@type": "ImageObject", url: absoluteUrl("/logo.png") } },
+    publisher: { "@type": "Organization", name: siteConfig.name, logo: { "@type": "ImageObject", url: absoluteUrl("/logo.webp") } },
     mainEntityOfPage: absoluteUrl(`/blog/${post.slug}`),
   };
 
